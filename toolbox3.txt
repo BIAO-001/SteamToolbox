@@ -11,4 +11,4 @@ CAPTCHA：DF2A3
 URL：https://pan.quark.cn/s/7d7f5854fc95
 BIAO_kernel：user32.dll,GreenLuma_2026_x86.dll,GreenLuma_2026_x64.dll,hid.dll,midimap.dll,xinput1_4.dll,steam.cfg,dwmapi.dll,OpenSteamTool.dll,opensteamtool.toml,opensteamtool/,cloud_redirect.dll,cloud_redirect.log,CaigamerQ.dll,version.dll,winmm.dll,bin/dwmapi.dll,appcache/appinfo.vdf,appcache/packageinfo.vdf
 kernelBeta：https://gitee.com/biaogeNB/SteamToolbox/releases/download/SteamToolBox/OpenSteamTool_Beta.zip
-allowlist：3755860、4710340、335300、1509960、774171、2527500、5031150、1426210、1321680、5072600
+allowlist：3755860、4710340、335300、1509960、774171、2527500、5031150、1426210、1321680、5072600、4150720
