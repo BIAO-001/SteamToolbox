@@ -3,7 +3,7 @@ depotkeys：https://pan.qzyun.net/f/d/Q046hX/depotkeys.json
 appids：https://pan.qzyun.net/f/d/z39GSw/appids.txt
 NSFW：https://pan.qzyun.net/f/d/3yjeSm/NSFW.txt
 Key time：2026.12.08--00：00
-Announcement：toolbox工具完全免费，禁止倒卖，抖音、闲鱼、拼多多、淘宝没有任何售卖，买了就退款+举报！工具仅在B站UP：B-I-A-O和菜玩社区内发布。卸载steamtools
+Announcement：工具完全免费，禁止倒卖，抖音、闲鱼、拼多多、淘宝没有任何售卖，买了就退款+举报！特别是抖音那个傻逼:阿晔 小心花钱被骗。卸载steamtools！
 kernel：2026.12.03--21：30
 version1：261116
 Update：https://gitee.com/biaogeNB/SteamToolbox/releases/download/SteamToolBox/steam-toolbox_v261116.zip
