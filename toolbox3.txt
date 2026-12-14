@@ -1,5 +1,5 @@
 appaccesstokens：https://pan.qzyun.net/f/d/9KvPSB/appaccesstokens.json
-depotkeys：hhttps://pan.qzyun.net/f/d/oVEGtB/depotkeys.json
+depotkeys：https://pan.qzyun.net/f/d/oVEGtB/depotkeys.json
 appids：https://pan.qzyun.net/f/d/EGkACp/appids.txt
 NSFW：https://pan.qzyun.net/f/d/3yjeSm/NSFW.txt
 Key time：2026.12.15--00：00
