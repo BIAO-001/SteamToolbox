@@ -2,7 +2,7 @@ appaccesstokens：https://pan.qzyun.net/f/d/Y5VgiR/appaccesstokens.json
 depotkeys：https://pan.qzyun.net/f/d/n3WOux/depotkeys.json
 appids：https://pan.qzyun.net/f/d/4rBxho/appids.txt
 NSFW：https://pan.qzyun.net/f/d/3yjeSm/NSFW.txt
-Key time：2026.12.17--00：00
+Key time：2026.12.18--00：00
 Announcement：工具完全免费，禁止倒卖，抖音、闲鱼、拼多多、淘宝没有任何售卖，买了就退款+举报！特别是抖音那个傻逼:阿晔 小心花钱被骗。卸载steamtools！
 kernel：2026.12.17--21：00
 version1：261116
