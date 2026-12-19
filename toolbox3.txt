@@ -1,7 +1,7 @@
-appaccesstokens：https://pan.qzyun.net/f/d/POmQH3/appaccesstokens.json
-depotkeys：https://pan.qzyun.net/f/d/1op0t1/depotkeys.json
-appids：https://pan.qzyun.net/f/d/rDzmT5/appids.txt
-NSFW：https://pan.qzyun.net/f/d/3yjeSm/NSFW.txt
+appaccesstokens：https://gitee.com/biaogeNB/appid/releases/download/BIAO/appaccesstokens.json
+depotkeys：https://gitee.com/biaogeNB/appid/releases/download/BIAO/depotkeys.json
+appids：https://gitee.com/biaogeNB/appid/releases/download/BIAO/appids.txt
+NSFW：https://gitee.com/biaogeNB/appid/releases/download/BIAO/NSFW.txt
 Key time：2026.12.19--00：00
 Announcement：工具完全免费，禁止倒卖，抖音、闲鱼、拼多多、淘宝没有任何售卖，买了就退款+举报！特别是抖音那个傻逼:阿晔 小心花钱被骗。卸载steamtools！
 kernel：2026.12.17--21：00
