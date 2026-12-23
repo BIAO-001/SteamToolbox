@@ -4,7 +4,7 @@ appids：https://pan.qzyun.net/f/d/XoDDfO/appids.txt
 NSFW：https://pan.qzyun.net/f/d/KZKosE/NSFW.txt
 Key time：2026.12.23--00：00
 Announcement：工具完全免费，禁止倒卖，抖音、闲鱼、拼多多、淘宝没有任何售卖，买了就退款+举报！特别是抖音那个傻逼:阿晔 小心花钱被骗。卸载steamtools！
-kernel：2026.12.19--16：44
+kernel：2026.12.23--12：26
 version1：261116
 Update：https://gitee.com/biaogeNB/SteamToolbox/releases/download/SteamToolBox/steam-toolbox_v261116.zip
 CAPTCHA：AS3A3
