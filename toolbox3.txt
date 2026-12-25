@@ -5,8 +5,9 @@ NSFW：https://pan.qzyun.net/f/d/KZKosE/NSFW.txt
 Key time：2026.12.25--00：00
 Announcement：工具完全免费，禁止倒卖，抖音、闲鱼、拼多多、淘宝没有任何售卖，买了就退款+举报！特别是抖音那个傻逼:阿晔 小心花钱被骗。卸载steamtools！
 kernel：2026.12.23--12：26
-version1：261116
-Update：https://gitee.com/biaogeNB/SteamToolbox/releases/download/SteamToolBox/steam-toolbox_v261116.zip
+version1：261225
+Update：https://gitee.com/biaogeNB/SteamToolbox/releases/download/SteamToolBox/Steam-Toolbox-261225-win64.zip
+update_sha256：8b1c497f0c9463828884241eced4dfb93e4cdb048f736ad99df4e067c45e0749
 CAPTCHA：SD6QQ3
 URL：https://pan.quark.cn/s/27a66d6e23a0
 BIAO_kernel：user32.dll,GreenLuma_2026_x86.dll,GreenLuma_2026_x64.dll,hid.dll,midimap.dll,xinput1_4.dll,steam.cfg,dwmapi.dll,OpenSteamTool.dll,opensteamtool.toml,opensteamtool/,cloud_redirect.dll,cloud_redirect.log,CaigamerQ.dll,version.dll,winmm.dll,bin/dwmapi.dll,appcache/achievementscache/,appcache/appinfo/,appcache/packageinfo.vdf,appcache/httpcache/
